@@ -1,0 +1,17 @@
+<svg width="640" height="520" viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="galleryEarringsTitle galleryEarringsDesc">
+  <title id="galleryEarringsTitle">Earrings gallery image</title>
+  <desc id="galleryEarringsDesc">Stylized earrings illustration with golden loops and gemstone highlights.</desc>
+  <defs>
+    <linearGradient id="galleryEarringsGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8dd82"/>
+      <stop offset="100%" stop-color="#c69520"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" rx="32" fill="#121010"/>
+  <path d="M220 170c0 0 18 20 0 52c-8 14-18 42-10 66" fill="none" stroke="url(#galleryEarringsGrad)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M420 170c0 0-18 20 0 52c8 14 18 42 10 66" fill="none" stroke="url(#galleryEarringsGrad)" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="200" cy="330" r="30" fill="#f6e0a4"/>
+  <circle cx="440" cy="330" r="30" fill="#f6e0a4"/>
+  <path d="M220 120c20 0 40 10 52 24" fill="none" stroke="#ffebaf" stroke-width="10" stroke-linecap="round"/>
+  <path d="M420 120c-20 0-40 10-52 24" fill="none" stroke="#ffebaf" stroke-width="10" stroke-linecap="round"/>
+</svg>

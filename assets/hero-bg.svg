@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#080606"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1180" cy="220" r="240" fill="#3b2b0f" fill-opacity="0.55"/>
+  <circle cx="420" cy="760" r="300" fill="#604a0b" fill-opacity="0.4"/>
+  <path d="M760 250c54-74 112-84 164-66 59 20 98 72 110 138 10 54-10 104-54 142-44 38-88 72-136 92-50-48-100-96-146-144 18-62 46-112 62-162z" fill="url(#gold)" fill-opacity="0.95"/>
+  <path d="M780 310c34-45 70-67 110-73 31-5 50 6 64 24 22 28 24 71 12 110-18 54-62 101-115 135-30-33-60-65-82-103 10-26 14-57 11-93z" fill="#0f0e0d" fill-opacity="0.75"/>
+  <path d="M720 470h180" stroke="#f6d67b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M734 500c43 52 69 113 78 176" stroke="#f6d67b" stroke-width="10" stroke-linecap="round"/>
+  <path d="M848 500c-43 52-69 113-78 176" stroke="#f6d67b" stroke-width="10" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d1404"/>
+      <stop offset="50%" stop-color="#090606"/>
+      <stop offset="100%" stop-color="#040404"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7e2a4"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9e6f0a"/>
+    </linearGradient>
+  </defs>
+</svg>

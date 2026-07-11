@@ -1,0 +1,16 @@
+<svg width="640" height="520" viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="galleryNecklaceTitle galleryNecklaceDesc">
+  <title id="galleryNecklaceTitle">Necklace gallery image</title>
+  <desc id="galleryNecklaceDesc">Abstract gold necklace drawing with delicate layered curves.</desc>
+  <defs>
+    <linearGradient id="galleryNecklaceGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe39d"/>
+      <stop offset="100%" stop-color="#d4a53a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" rx="32" fill="#0f0d0d"/>
+  <path d="M100 420c140-62 228-210 440-200" fill="none" stroke="url(#galleryNecklaceGrad)" stroke-width="28" stroke-linecap="round"/>
+  <path d="M140 380c160-50 256-182 398-160" fill="none" stroke="#f5d27e" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="320" cy="220" r="24" fill="#f9df9d"/>
+  <circle cx="260" cy="290" r="18" fill="#f9df9d"/>
+  <circle cx="400" cy="300" r="18" fill="#f9df9d"/>
+</svg>

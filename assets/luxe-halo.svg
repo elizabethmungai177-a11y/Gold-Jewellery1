@@ -1,0 +1,23 @@
+<svg width="640" height="640" viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="haloTitle haloDesc">
+  <title id="haloTitle">Gold ring halo illustration</title>
+  <desc id="haloDesc">Polished gold ring with glowing halo accents on a dark panel.</desc>
+  <defs>
+    <linearGradient id="haloGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7d66a"/>
+      <stop offset="100%" stop-color="#c18f24"/>
+    </linearGradient>
+    <radialGradient id="haloGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff2b5" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d0a53c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="640" rx="40" fill="#111010"/>
+  <circle cx="430" cy="200" r="68" fill="url(#haloGlow)" opacity="0.75"/>
+  <path d="M200 260c36-54 96-88 170-90 60-2 112 30 136 80" fill="none" stroke="url(#haloGrad)" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="320" cy="360" r="100" fill="none" stroke="url(#haloGrad)" stroke-width="28"/>
+  <circle cx="320" cy="360" r="48" fill="#f8e5a8"/>
+  <path d="M280 280l64 42" fill="none" stroke="#f9e2af" stroke-width="12" stroke-linecap="round"/>
+  <path d="M240 390c20-22 36-52 58-62" fill="none" stroke="#f5d78f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="120" cy="520" r="30" fill="rgba(255,215,95,0.18)"/>
+  <circle cx="520" cy="520" r="22" fill="rgba(255,215,95,0.16)"/>
+</svg>

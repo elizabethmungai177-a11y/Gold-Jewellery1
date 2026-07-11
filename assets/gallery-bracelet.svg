@@ -1,0 +1,15 @@
+<svg width="640" height="520" viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="galleryBraceletTitle galleryBraceletDesc">
+  <title id="galleryBraceletTitle">Bracelet gallery image</title>
+  <desc id="galleryBraceletDesc">Gold bracelet with layered arcs and glowing highlights.</desc>
+  <defs>
+    <linearGradient id="galleryBraceletGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9d47a"/>
+      <stop offset="100%" stop-color="#c98d1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" rx="32" fill="#120f10"/>
+  <path d="M120 300c80-100 220-160 380-120" fill="none" stroke="url(#galleryBraceletGrad)" stroke-width="28" stroke-linecap="round"/>
+  <path d="M140 330c90-90 232-130 364-90" fill="none" stroke="#f7df9d" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="160" cy="330" r="18" fill="#f8e6a8"/>
+  <circle cx="500" cy="240" r="24" fill="#f8e6a8"/>
+</svg>

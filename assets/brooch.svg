@@ -1,0 +1,20 @@
+<svg width="640" height="640" viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="broochTitle broochDesc">
+  <title id="broochTitle">Golden brooch illustration</title>
+  <desc id="broochDesc">Elegant brooch with pearl and gold decorative lines on a dark background.</desc>
+  <defs>
+    <linearGradient id="broochGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9dd7a"/>
+      <stop offset="100%" stop-color="#c79b22"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" rx="40" fill="#100f11"/>
+  <circle cx="320" cy="310" r="160" fill="rgba(255,215,95,0.16)"/>
+  <ellipse cx="320" cy="310" rx="125" ry="125" fill="none" stroke="url(#broochGrad)" stroke-width="22"/>
+  <circle cx="320" cy="310" r="48" fill="#ffebc3"/>
+  <path d="M320 360c30 24 80 48 108 20" fill="none" stroke="#f6d48a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M320 260c-32-18-72-26-104-4" fill="none" stroke="#f6d48a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M220 220l50-50" fill="none" stroke="url(#broochGrad)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M420 220l-50-50" fill="none" stroke="url(#broochGrad)" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="210" cy="410" r="16" fill="#f7e2a3" opacity="0.9"/>
+  <circle cx="430" cy="410" r="16" fill="#f7e2a3" opacity="0.9"/>
+</svg>
